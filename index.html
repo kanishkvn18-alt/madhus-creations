@@ -2,228 +2,332 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Explore beautiful sarees, dress materials and designer blouse stitching at Madhu's Creations.">
-  <title>Madhu's Creations | Elegance Woven in Every Thread</title>
-  <style>
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    body {
-      font-family: Georgia, serif;
-      background: #fffaf2;
-      color: #39251f;
-    }
-
-    header {
-      background: #4b1725;
-      color: #f7e6bd;
-      text-align: center;
-      padding: 25px 15px;
-    }
-
-    header h1 {
-      font-size: 30px;
-      letter-spacing: 2px;
-    }
-
-    header p {
-      margin-top: 8px;
-      font-size: 13px;
-      letter-spacing: 1px;
-    }
-
-    nav {
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 22px;
-      padding: 17px 10px;
-      background: #f0e4d0;
-    }
-
-    nav a {
-      color: #4b1725;
-      text-decoration: none;
-      font-size: 14px;
-    }
-
-    .hero {
-      min-height: 430px;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: center;
-      text-align: center;
-      padding: 45px 20px;
-      background: linear-gradient(135deg, #f3dfc2, #dfbd9c);
-    }
-
-    .hero .eyebrow {
-      text-transform: uppercase;
-      letter-spacing: 4px;
-      font-size: 12px;
-      margin-bottom: 18px;
-    }
-
-    .hero h2 {
-      font-size: clamp(38px, 9vw, 62px);
-      margin-bottom: 18px;
-    }
-
-    .hero p {
-      max-width: 520px;
-      font-size: 17px;
-      line-height: 1.8;
-    }
-
-    .btn {
-      display: inline-block;
-      margin-top: 28px;
-      padding: 15px 30px;
-      background: #4b1725;
-      color: white;
-      text-decoration: none;
-      letter-spacing: 1px;
-    }
-
-    section {
-      padding: 60px 20px;
-      text-align: center;
-    }
-
-    section h2 {
-      font-size: 32px;
-      margin-bottom: 15px;
-    }
-
-    .intro {
-      color: #806b60;
-      line-height: 1.8;
-    }
-
-    .categories {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-      gap: 20px;
-      max-width: 1000px;
-      margin: 35px auto 0;
-    }
-
-    .category {
-      padding: 38px 18px;
-      background: #f1e4d3;
-      border: 1px solid #dfc8a9;
-    }
-
-    .category h3 {
-      font-size: 22px;
-      margin-bottom: 12px;
-    }
-
-    .category p {
-      font-size: 14px;
-      color: #806b60;
-      line-height: 1.7;
-    }
-
-    .about {
-      background: #f3eadf;
-    }
-
-    .about p {
-      max-width: 650px;
-      margin: auto;
-    }
-
-    footer {
-      padding: 30px 15px;
-      background: #4b1725;
-      color: #f7e6bd;
-      text-align: center;
-      line-height: 2;
-      font-size: 13px;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Madhu's Creations | Elegance Woven in Every Thread</title>
+<meta name="description" content="Discover beautiful sarees, dress materials, petticoats and designer blouse stitching at Madhu's Creations.">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --maroon: #501c2c;
+  --deep: #32121e;
+  --gold: #c6a46a;
+  --cream: #fbf7ef;
+  --ink: #30252a;
+  --muted: #81747a;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--ink);
+  font-family: 'DM Sans', sans-serif;
+}
+.topline {
+  background: var(--deep);
+  color: #f5e8d0;
+  text-align: center;
+  padding: 9px 12px;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+header {
+  padding: 23px 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  background: #fffdf9;
+  border-bottom: 1px solid #eadfce;
+}
+.brand {
+  color: var(--maroon);
+  font: 600 27px 'Playfair Display', serif;
+}
+.brand small {
+  display: block;
+  font: 9px 'DM Sans', sans-serif;
+  letter-spacing: 3px;
+  color: var(--gold);
+  text-transform: uppercase;
+  margin-top: 5px;
+}
+nav { display: flex; gap: 24px; flex-wrap: wrap; }
+nav a {
+  color: var(--ink);
+  text-decoration: none;
+  font-size: 12px;
+}
+nav a:hover { color: var(--gold); }
+.hero {
+  min-height: 520px;
+  padding: 75px 8%;
+  display: flex;
+  align-items: center;
+  background:
+    radial-gradient(ellipse at 85% 45%, #96616b 0%, transparent 42%),
+    linear-gradient(115deg, #35131f, #682b3c 65%, #8b5360);
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+.hero:after {
+  content: "✦";
+  position: absolute;
+  right: 9%;
+  top: 12%;
+  color: #d7b77c;
+  font-size: 190px;
+  opacity: .22;
+}
+.hero-content { max-width: 570px; position: relative; z-index: 1; }
+.eyebrow {
+  color: #e0c28c;
+  font-size: 11px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}
+h1 {
+  font: 500 clamp(43px, 7vw, 76px)/1.12 'Playfair Display', serif;
+  margin: 22px 0;
+}
+.hero p {
+  color: #f0e2df;
+  font-size: 15px;
+  line-height: 1.9;
+  max-width: 450px;
+}
+.button {
+  display: inline-block;
+  background: var(--gold);
+  color: #2d1720;
+  text-decoration: none;
+  padding: 15px 27px;
+  margin-top: 20px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+.section { padding: 75px 7%; }
+.section-heading { text-align: center; margin-bottom: 38px; }
+.section-heading span {
+  color: #a88653;
+  letter-spacing: 3px;
+  font-size: 10px;
+  text-transform: uppercase;
+}
+.section-heading h2 {
+  font: 500 clamp(30px, 5vw, 43px) 'Playfair Display', serif;
+  color: var(--maroon);
+  margin: 12px 0;
+}
+.section-heading p { color: var(--muted); font-size: 13px; }
+.categories {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 17px;
+}
+.category {
+  min-height: 225px;
+  padding: 24px 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  color: white;
+  text-decoration: none;
+  background: linear-gradient(145deg, #8e5964, #411b2a);
+  position: relative;
+  overflow: hidden;
+}
+.category:nth-child(2) { background: linear-gradient(145deg,#c4a17c,#74513f); }
+.category:nth-child(3) { background: linear-gradient(145deg,#8d7772,#47333b); }
+.category:nth-child(4) { background: linear-gradient(145deg,#a17b62,#552b39); }
+.category:before {
+  content: "✧";
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  font-size: 70px;
+  color: #f5dfb2;
+  opacity: .35;
+}
+.category h3 {
+  font: 24px 'Playfair Display', serif;
+  margin: 0 0 7px;
+  position: relative;
+}
+.category p { margin: 0; font-size: 11px; color: #f4e8df; }
+.feature {
+  background: #f1e9dc;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 45px;
+}
+.feature-art {
+  min-height: 330px;
+  background: linear-gradient(145deg,#d5b98d,#8b5360 55%,#421b2b);
+  display: grid;
+  place-items: center;
+  color: #f8e9c8;
+  font: 65px 'Playfair Display', serif;
+}
+.feature h2 {
+  font: 42px 'Playfair Display', serif;
+  color: var(--maroon);
+  margin: 15px 0;
+}
+.feature p { color: var(--muted); line-height: 1.9; font-size: 14px; }
+.services {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+.service {
+  background: #fffdf9;
+  border: 1px solid #eee3d5;
+  padding: 30px 22px;
+  text-align: center;
+}
+.service .symbol { font-size: 29px; color: var(--gold); }
+.service h3 { font: 22px 'Playfair Display',serif; color: var(--maroon); }
+.service p { font-size: 12px; color: var(--muted); line-height: 1.8; }
+.contact {
+  background: var(--deep);
+  color: #fff7ed;
+  text-align: center;
+}
+.contact h2 {
+  font: 42px 'Playfair Display',serif;
+  margin: 14px 0;
+}
+.contact p { color: #e4d2d0; line-height: 1.8; }
+.contact a { color: #e4c58d; }
+footer {
+  background: #241019;
+  color: #d9c8c0;
+  text-align: center;
+  padding: 25px 15px;
+  font-size: 11px;
+  line-height: 2;
+}
+@media(max-width:750px) {
+  header { flex-direction: column; text-align: center; }
+  nav { justify-content: center; gap: 15px; }
+  .hero { min-height: 440px; padding: 65px 7%; }
+  .categories { grid-template-columns: repeat(2,1fr); }
+  .category { min-height: 190px; }
+  .feature { grid-template-columns: 1fr; gap: 25px; }
+  .feature-art { min-height: 230px; }
+  .services { grid-template-columns: 1fr; }
+  .section { padding: 55px 6%; }
+}
+</style>
 </head>
-
 <body>
-  <header>
-    <h1>MADHU'S CREATIONS</h1>
-    <p>ELEGANCE WOVEN IN EVERY THREAD</p>
-  </header>
 
+<div class="topline">A TOUCH OF TRADITION · A WORLD OF ELEGANCE</div>
+
+<header>
+  <div class="brand">
+    Madhu's Creations
+    <small>Elegance Woven in Every Thread</small>
+  </div>
   <nav>
     <a href="#home">Home</a>
     <a href="#collections">Collections</a>
     <a href="#about">Our Story</a>
+    <a href="#services">Services</a>
     <a href="#contact">Contact</a>
   </nav>
+</header>
 
-  <main>
-    <div class="hero" id="home">
-      <p class="eyebrow">A Celebration of Tradition</p>
-      <h2>Grace in Every Weave</h2>
-      <p>
-        Discover timeless sarees, beautiful dress materials
-        and exquisite boutique craftsmanship.
-      </p>
-      <a class="btn" href="#collections">EXPLORE COLLECTIONS</a>
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="eyebrow">The art of timeless elegance</div>
+    <h1>Grace in Every Weave.</h1>
+    <p>Discover beautiful sarees, thoughtfully selected dress materials and exquisite blouse designs. Celebrate every occasion with elegance from Madhu's Creations.</p>
+    <a class="button" href="#collections">Explore Collections</a>
+  </div>
+</section>
+
+<section class="section" id="collections">
+  <div class="section-heading">
+    <span>Discover your style</span>
+    <h2>Our Collections</h2>
+    <p>Tradition, beauty and craftsmanship in every choice.</p>
+  </div>
+  <div class="categories">
+    <a class="category" href="#contact">
+      <h3>Beautiful Sarees</h3>
+      <p>Elegance for every occasion</p>
+    </a>
+    <a class="category" href="#contact">
+      <h3>Dress Materials</h3>
+      <p>Create your own signature style</p>
+    </a>
+    <a class="category" href="#contact">
+      <h3>Petticoats</h3>
+      <p>Comfort in every detail</p>
+    </a>
+    <a class="category" href="#contact">
+      <h3>Designer Blouses</h3>
+      <p>Made with a personal touch</p>
+    </a>
+  </div>
+</section>
+
+<section class="section feature" id="about">
+  <div class="feature-art">✧ MC ✧</div>
+  <div>
+    <div class="eyebrow">Welcome to our world</div>
+    <h2>Tradition, with a touch of you.</h2>
+    <p>At Madhu's Creations, we believe every outfit tells a story. From graceful sarees to carefully tailored blouses, we bring together timeless Indian style and personal attention.</p>
+    <p>Find something special for your celebrations, everyday moments and everything in between.</p>
+    <a class="button" href="#contact">Get in Touch</a>
+  </div>
+</section>
+
+<section class="section" id="services">
+  <div class="section-heading">
+    <span>More than a collection</span>
+    <h2>A Personal Touch</h2>
+    <p>Thoughtful service for your special occasions.</p>
+  </div>
+  <div class="services">
+    <div class="service">
+      <div class="symbol">✧</div>
+      <h3>Curated Collections</h3>
+      <p>Explore sarees and dress materials selected with care.</p>
     </div>
+    <div class="service">
+      <div class="symbol">❋</div>
+      <h3>Blouse Stitching</h3>
+      <p>Personalised blouse stitching to complement your style.</p>
+    </div>
+    <div class="service">
+      <div class="symbol">♡</div>
+      <h3>Personal Attention</h3>
+      <p>Friendly assistance to help you find the right choice.</p>
+    </div>
+  </div>
+</section>
 
-    <section id="collections">
-      <h2>Our Collections</h2>
-      <p class="intro">A touch of tradition. A world of elegance.</p>
+<section class="section contact" id="contact">
+  <div class="eyebrow">We would love to hear from you</div>
+  <h2>Let's Find Your Elegance.</h2>
+  <p>For product enquiries, orders and blouse stitching details,<br>please get in touch with Madhu's Creations.</p>
+  <p>Phone / WhatsApp: <a href="https://wa.me/">Add your business number</a></p>
+  <p>Instagram: Add your Instagram page</p>
+</section>
 
-      <div class="categories">
-        <div class="category">
-          <h3>Beautiful Sarees</h3>
-          <p>Discover sarees for every special occasion.</p>
-        </div>
+<footer>
+  <div>Madhu's Creations</div>
+  Elegance Woven in Every Thread
+  <div>© 2026 Madhu's Creations. All rights reserved.</div>
+</footer>
 
-        <div class="category">
-          <h3>Dress Materials</h3>
-          <p>Find fabrics that inspire your personal style.</p>
-        </div>
-
-        <div class="category">
-          <h3>Saree Petticoats</h3>
-          <p>Comfort and elegance in every detail.</p>
-        </div>
-
-        <div class="category">
-          <h3>Designer Blouses</h3>
-          <p>Personalized blouse stitching with care.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="about" id="about">
-      <h2>Our Story</h2>
-      <p class="intro">
-        Welcome to Madhu's Creations, where tradition meets
-        elegance. We celebrate beautiful fabrics, timeless
-        designs and the joy of dressing beautifully.
-      </p>
-    </section>
-
-    <section id="contact">
-      <h2>Get in Touch</h2>
-      <p class="intro">
-        We would love to help you find something beautiful.
-      </p>
-      <p style="margin-top:18px;">Contact details coming soon.</p>
-    </section>
-  </main>
-
-  <footer>
-    <strong>MADHU'S CREATIONS</strong>
-    <p>Elegance Woven in Every Thread</p>
-    <p>© 2026 Madhu's Creations. All rights reserved.</p>
-  </footer>
 </body>
 </html>
